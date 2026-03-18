@@ -1,0 +1,6 @@
+id=uvccamera_enabler
+name=UVC Camera Enabler
+version=1.0.0
+versionCode=100
+author=UVCEnabler
+description=Force USB UVC external camera as the only usable system camera. Requires LSPosed module for full functionality.

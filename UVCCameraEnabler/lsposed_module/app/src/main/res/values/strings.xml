@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UVC Camera Enabler</string>
+    <string name="module_description">Force USB UVC external camera as the only usable system camera</string>
+    <string name="module_version">1.0.0</string>
+    <string name="settings_title">UVC Camera Enabler Settings</string>
+    <string name="enable_module">Enable Module</string>
+    <string name="block_internal_cameras">Block Internal Cameras</string>
+    <string name="spoof_hardware_level">Spoof Hardware Level</string>
+    <string name="verbose_logging">Verbose Logging</string>
+</resources>

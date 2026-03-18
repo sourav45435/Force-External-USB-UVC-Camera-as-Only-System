@@ -1,0 +1,20 @@
+# UVC Camera Enabler Configuration
+
+# Enable/disable module
+enabled=true
+
+# Block internal cameras when UVC is connected
+block_internal_cameras=true
+
+# Spoof hardware level (EXTERNAL -> FULL)
+spoof_hardware_level=true
+
+# Enable verbose logging
+verbose_logging=false
+
+# UVC camera priority (when multiple connected)
+# 0 = first detected, 1 = highest resolution
+uvc_priority=0
+
+# Force camera ID for UVC
+uvc_camera_id=0

@@ -1,0 +1,10 @@
+# UVC Camera Enabler Module Properties
+id=uvccamera_enabler
+name=UVC Camera Enabler
+version=1.0.0
+versionCode=100
+author=UVCEnabler
+description=Force USB UVC external camera as the only usable system camera
+minApiVersion=100
+targetApiVersion=100
+staticScope=false

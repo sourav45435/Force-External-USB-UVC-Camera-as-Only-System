@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LSPosed scope - apps to hook -->
+    <string-array name="xposed_scope">
+        <!-- System framework -->
+        <item>android</item>
+        <!-- Camera apps -->
+        <item>com.android.camera2</item>
+        <item>com.google.android.GoogleCameraEng</item>
+        <item>com.google.android.GoogleCamera</item>
+        <item>com.android.camera</item>
+        <!-- Popular third-party camera apps -->
+        <item>net.sourceforge.opencamera</item>
+        <item>com.pashapuma.pix.camera</item>
+        <item>com.camera.fiilter</item>
+        <!-- Communication apps -->
+        <item>com.whatsapp</item>
+        <item>com.instagram.android</item>
+        <item>com.snapchat.android</item>
+        <item>com.discord</item>
+        <item>com.telegram.messenger</item>
+        <item>com.viber.voip</item>
+        <item>com.skype.raider</item>
+        <item>com.microsoft.teams</item>
+        <item>us.zoom.videomeetings</item>
+        <!-- Social media -->
+        <item>com.facebook.katana</item>
+        <item>com.facebook.orca</item>
+        <item>com.twitter.android</item>
+        <item>com.linkedin.android</item>
+        <item>com.zhiliaoapp.musically</item>
+        <!-- Banking apps (for face recognition) -->
+        <item>com.chase.sig.android</item>
+        <item>com.bankofamerica.mobilebanking</item>
+        <item>com.wf.wellsfargomobile</item>
+        <item>com.citi.citimobile</item>
+        <!-- Video conferencing -->
+        <item>com.google.android.apps.meetings</item>
+        <item>com.google.android.apps.tachyon</item>
+    </string-array>
+</resources>
